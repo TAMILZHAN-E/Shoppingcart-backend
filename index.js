@@ -41,10 +41,10 @@ mongoose.connect(process.env.MONGO_URI)
 //   res.send(users)
 // })
 
-const db = mongoose.model("ecommerce", {
+const db = mongoose.model("products", {
   pid: { type: Number, unique: true },
   pname: { type: String },
-  pprice: Number,
+  pprice: Number
 });
 
 app.post('/add_product', async (req, res) => {
@@ -115,3 +115,4 @@ app.delete('/add_product/:pid', async (req, res) => {
 //   const deletedata=await Product.findOneAndDelete({id:req.params.id})
 //   res.send(deletedata)
 // })
+
